@@ -1,6 +1,7 @@
 # Guarded AI Investment Assistant: An Access Layer Between an LLM and Your Money
 
-Prashant · Annuity Capstone Winter 2026 (Track A: paper trading) · Annuity, The Finance Club, IIT Gandhinagar · Code: \[GitHub link here\]
+Prashant · Annuity Capstone Winter 2026 (Track A: paper trading)
+· Code: https://github.com/prashantjangir-git-hub/Guarded-AI-Investment-Assistant
 
 ## 1. Summary
 
